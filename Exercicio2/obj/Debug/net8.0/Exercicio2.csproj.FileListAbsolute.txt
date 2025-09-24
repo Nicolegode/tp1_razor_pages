@@ -1,0 +1,14 @@
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/bin/Debug/net8.0/Exercicio2
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/bin/Debug/net8.0/Exercicio2.deps.json
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/bin/Debug/net8.0/Exercicio2.runtimeconfig.json
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/bin/Debug/net8.0/Exercicio2.dll
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/bin/Debug/net8.0/Exercicio2.pdb
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/Exercicio2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/Exercicio2.AssemblyInfoInputs.cache
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/Exercicio2.AssemblyInfo.cs
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/Exercicio2.csproj.CoreCompileInputs.cache
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/Exercicio2.dll
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/refint/Exercicio2.dll
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/Exercicio2.pdb
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/Exercicio2.genruntimeconfig.cache
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/Exercicio2/obj/Debug/net8.0/ref/Exercicio2.dll

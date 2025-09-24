@@ -1,0 +1,58 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Product Catalog - Home";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Product Catalog</h1>
+    <p class="lead">Sistema de Gerenciamento de Produtos</p>
+    
+    <div class="row mt-5">
+        <div class="col-md-6 offset-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="fas fa-plus-circle text-primary"></i> 
+                        Adicionar Produto
+                    </h5>
+                    <p class="card-text">Cadastre novos produtos no sistema</p>
+                    <a href="/AddProduct" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Novo Produto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="fas fa-list text-success"></i> 
+                        Listar Produtos
+                    </h5>
+                    <p class="card-text">Visualize todos os produtos cadastrados</p>
+                    <a href="/Products" class="btn btn-success">
+                        <i class="fas fa-eye"></i> Ver Produtos
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <i class="fas fa-info-circle text-info"></i> 
+                        Sobre
+                    </h5>
+                    <p class="card-text">Informações sobre o sistema</p>
+                    <a href="/About" class="btn btn-info">
+                        <i class="fas fa-info"></i> Sobre
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

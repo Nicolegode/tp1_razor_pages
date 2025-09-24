@@ -1,0 +1,64 @@
+@page
+@model ProductCatalog.Pages.AboutModel
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h3 class="text-center mb-0">
+                        <i class="fas fa-info-circle"></i> Sobre o Product Catalog
+                    </h3>
+                </div>
+                <div class="card-body">
+                    <h5>📋 Descrição do Sistema</h5>
+                    <p>O <strong>Product Catalog</strong> é um sistema web desenvolvido em ASP.NET Core com Razor Pages para gerenciamento de produtos.</p>
+                    
+                    <h5>🚀 Funcionalidades</h5>
+                    <ul>
+                        <li>Cadastro de novos produtos</li>
+                        <li>Listagem de produtos cadastrados</li>
+                        <li>Validação de formulários</li>
+                        <li>Interface responsiva</li>
+                    </ul>
+                    
+                    <h5>🛠️ Tecnologias Utilizadas</h5>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul>
+                                <li>ASP.NET Core 8.0</li>
+                                <li>Razor Pages</li>
+                                <li>Bootstrap 5</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul>
+                                <li>Font Awesome</li>
+                                <li>Data Annotations</li>
+                                <li>Model Binding</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <h5>👩‍💻 Desenvolvido por</h5>
+                    <p>Nicole - Engenheira de Software</p>
+                    
+                    <h5>📅 Versão</h5>
+                    <p>1.0.0 - Janeiro 2024</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="/" class="btn btn-primary">
+                    <i class="fas fa-home"></i> Voltar ao Início
+                </a>
+                <a href="/AddProduct" class="btn btn-success">
+                    <i class="fas fa-plus"></i> Adicionar Produto
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

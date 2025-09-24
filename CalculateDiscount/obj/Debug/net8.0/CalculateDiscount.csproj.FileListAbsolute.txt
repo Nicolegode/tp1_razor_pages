@@ -1,0 +1,14 @@
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/bin/Debug/net8.0/CalculateDiscount
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/bin/Debug/net8.0/CalculateDiscount.deps.json
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/bin/Debug/net8.0/CalculateDiscount.runtimeconfig.json
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/bin/Debug/net8.0/CalculateDiscount.dll
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/bin/Debug/net8.0/CalculateDiscount.pdb
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/CalculateDiscount.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/CalculateDiscount.AssemblyInfoInputs.cache
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/CalculateDiscount.AssemblyInfo.cs
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/CalculateDiscount.csproj.CoreCompileInputs.cache
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/CalculateDiscount.dll
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/refint/CalculateDiscount.dll
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/CalculateDiscount.pdb
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/CalculateDiscount.genruntimeconfig.cache
+/Users/nicolegode/RiderProjects/tp1.net.nicole.gode/CalculateDiscount/obj/Debug/net8.0/ref/CalculateDiscount.dll
